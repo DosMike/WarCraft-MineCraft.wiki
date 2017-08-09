@@ -54,6 +54,8 @@ The comparator describes the method that's used to compare both expressions, the
 `OUTPUTS` are structured like `OUTPUT[ | OUTPUT[...]]` where a output consists of: <br>
 `SKILLACTION [EXPRESSION[ | EXPRESSION[...]]`
 
+Outputs are executed in order until the first output fails.
+
 The available skill actions are defined by WarCraft and companion plugins, the default ones are listed below. The amount of expressions required per skill-action depends on the skill-actions and is also (for the default actions) in the list below.
 
 `EXPRESSION` can be:<br>
